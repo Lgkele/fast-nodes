@@ -6,102 +6,33 @@ log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
   - name: "fast-001"
+    type: vmess
+    server: "38.64.138.187"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-002"
     type: ss
     server: "156.146.38.170"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "fast-002"
+  - name: "fast-003"
     type: ss
     server: "156.146.38.168"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "fast-003"
-    type: ss
-    server: "67.220.73.247"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "DGjtV63aPW3E"
   - name: "fast-004"
-    type: ss
-    server: "38.128.66.32"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-005"
     type: ss
     server: "156.146.38.169"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "fast-006"
-    type: ss
-    server: "108.181.88.2"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "6yzcGxLalx0T"
-  - name: "fast-007"
-    type: ss
-    server: "138.199.42.68"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-  - name: "fast-008"
-    type: ss
-    server: "67.220.73.178"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-009"
-    type: ss
-    server: "216.106.178.169"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-010"
-    type: ss
-    server: "38.64.138.135"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-011"
-    type: ss
-    server: "37.19.198.160"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "fast-012"
-    type: ss
-    server: "37.19.198.236"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "fast-013"
-    type: ss
-    server: "15.204.246.108"
-    port: 8881
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-  - name: "fast-014"
-    type: vmess
-    server: "38.128.66.212"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "fast-015"
-    type: vmess
-    server: "162.251.60.97"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "fast-016"
+  - name: "fast-005"
     type: vmess
     server: "38.128.66.241"
     port: 1270
@@ -110,7 +41,140 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
+  - name: "fast-006"
+    type: ss
+    server: "138.199.42.68"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+  - name: "fast-007"
+    type: ss
+    server: "108.181.88.2"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6yzcGxLalx0T"
+  - name: "fast-008"
+    type: vmess
+    server: "162.251.60.97"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-009"
+    type: ss
+    server: "45.86.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-010"
+    type: ss
+    server: "38.128.66.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-011"
+    type: ss
+    server: "38.64.138.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-012"
+    type: ss
+    server: "216.106.178.169"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-013"
+    type: ss
+    server: "67.220.73.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-014"
+    type: ss
+    server: "38.22.17.214"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-015"
+    type: vless
+    server: "104.16.148.244"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: ws
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "fast-016"
+    type: vmess
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "fast-017"
+    type: ss
+    server: "67.220.73.247"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "DGjtV63aPW3E"
+  - name: "fast-018"
+    type: vmess
+    server: "38.128.66.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-019"
+    type: vmess
+    server: "38.128.66.249"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-020"
+    type: vmess
+    server: "162.251.61.46"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-021"
+    type: vless
+    server: "8.6.112.86"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: ws
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "fast-022"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: ws
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.net"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "fast-023"
     type: vmess
     server: "38.64.138.135"
     port: 1270
@@ -119,49 +183,76 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "fast-018"
+  - name: "fast-024"
     type: ss
-    server: "15.204.246.132"
-    port: 7307
-    cipher: "aes-256-gcm"
-    password: "FoOiGlkAA9yPEGP"
-  - name: "fast-019"
-    type: ss
-    server: "15.204.233.41"
-    port: 8882
+    server: "15.204.246.108"
+    port: 8881
     cipher: "aes-256-gcm"
     password: "kDWvXYZoTBcGkC4"
-  - name: "fast-020"
+  - name: "fast-025"
+    type: vmess
+    server: "172.111.36.123"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-026"
     type: ss
-    server: "137.184.174.93"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-  - name: "fast-021"
+    server: "15.204.246.107"
+    port: 8888
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+  - name: "fast-027"
+    type: vless
+    server: "202.37.33.80"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: ws
+    ws-opts:
+      path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "fast-028"
+    type: vless
+    server: "185.18.250.2"
+    port: 443
+    uuid: "167d7768-2f0a-4f9d-86e0-81514362c189"
+    tls: true
+    servername: "worker3.biwir20896.workers.dev"
+    network: ws
+    ws-opts:
+      path: "/LF5LdoZelHLG07nl"
+      headers:
+        Host: "worker3.biwir20896.workers.dev"
+  - name: "fast-029"
+    type: ss
+    server: "135.148.42.13"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+  - name: "fast-030"
+    type: vless
+    server: "104.26.12.31"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: ws
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "fast-031"
     type: ss
     server: "138.197.141.58"
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
-  - name: "fast-022"
-    type: vless
-    server: "154.197.64.252"
-    port: 443
-    uuid: "a299e0aa-1613-476b-b488-8ee8337d9ae1"
-    tls: true
-    servername: "worker3.voxili9688.workers.dev"
-    network: ws
-    ws-opts:
-      path: "/HGCmKaXbRNqpZqMv"
-      headers:
-        Host: "worker3.voxili9688.workers.dev"
-  - name: "fast-023"
-    type: ss
-    server: "184.107.106.77"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-  - name: "fast-024"
+  - name: "fast-032"
     type: vless
     server: "69.48.201.136"
     port: 30016
@@ -171,28 +262,26 @@ proxies:
       path: "/usserver"
       headers:
         Host: "zoom.us"
-  - name: "fast-025"
+  - name: "fast-033"
     type: vless
-    server: "188.114.98.0"
+    server: "66.163.113.197"
     port: 443
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     tls: true
-    servername: "freeceshi6.frii.site"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "fast-026"
-    type: vmess
-    server: "172.111.38.246"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "fast-027"
+    servername: "kuruish.org"
+  - name: "fast-034"
+    type: ss
+    server: "137.184.174.93"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+  - name: "fast-035"
+    type: ss
+    server: "134.195.198.163"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "PmCqK98WqhSC"
+  - name: "fast-036"
     type: vless
     server: "188.114.98.0"
     port: 443
@@ -204,30 +293,34 @@ proxies:
       path: "/"
       headers:
         Host: "farsnewsir.pages.dev"
-  - name: "fast-028"
+  - name: "fast-037"
+    type: ss
+    server: "98.98.79.198"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+  - name: "fast-038"
     type: vmess
-    server: "38.107.226.5"
+    server: "38.91.100.16"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "fast-029"
-    type: vmess
-    server: "104.18.42.163"
+  - name: "fast-039"
+    type: vless
+    server: "154.197.64.252"
     port: 443
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    alterId: 0
-    cipher: "auto"
+    uuid: "39131eb6-88da-481d-8a38-bae3ecbbda7e"
     tls: true
-    servername: "guanwang.awsno.com"
+    servername: "worker3.keribe1542.workers.dev"
     network: ws
     ws-opts:
-      path: "/hls/cctv5phd.m3u8"
+      path: "/JVfQVSkS4J96MY2Y"
       headers:
-        Host: "guanwang.awsno.com"
-  - name: "fast-030"
+        Host: "worker3.keribe1542.workers.dev"
+  - name: "fast-040"
     type: vmess
     server: "172.64.145.93"
     port: 443
@@ -241,175 +334,61 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
-  - name: "fast-031"
-    type: vless
-    server: "170.114.45.6"
-    port: 8080
-    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "free.nadun.store"
-  - name: "fast-032"
-    type: vless
-    server: "170.114.46.6"
-    port: 8080
-    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "free.nadun.store"
-  - name: "fast-033"
-    type: vless
-    server: "104.19.33.25"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-034"
-    type: vless
-    server: "170.114.45.6"
-    port: 80
-    uuid: "9ce32242-557a-4d18-864d-c9c385b3dfa4"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "matrix.learnpodedu.com"
-  - name: "fast-035"
-    type: vmess
-    server: "chatgpt.com"
-    port: 8443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "fast-036"
-    type: vless
-    server: "104.24.0.1"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-037"
-    type: vless
-    server: "104.16.111.102"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-038"
-    type: vless
-    server: "104.21.70.21"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-039"
-    type: vless
-    server: "162.159.254.3"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-040"
-    type: vless
-    server: "104.21.34.106"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
   - name: "fast-041"
-    type: vless
-    server: "172.67.156.147"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-042"
-    type: vless
-    server: "104.27.46.35"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-043"
-    type: vless
-    server: "188.114.97.6"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-044"
     type: vmess
-    server: "188.114.96.3"
-    port: 8443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    server: "172.67.190.164"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
     alterId: 0
     cipher: "auto"
     tls: true
-    servername: "v2ray1.dozapp.xyz"
+    servername: "guanwang.awsno.com"
     network: ws
     ws-opts:
-      path: "/lMnsZUN4/"
+      path: "/hls/cctv5phd.m3u8"
       headers:
-        Host: "v2ray1.dozapp.xyz"
+        Host: "guanwang.awsno.com"
+  - name: "fast-042"
+    type: vmess
+    server: "104.18.42.163"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "fast-043"
+    type: vmess
+    server: "188.114.99.137"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "fast-044"
+    type: vless
+    server: "170.114.45.6"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
   - name: "fast-045"
     type: vless
-    server: "104.16.10.48"
+    server: "104.19.12.94"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -421,19 +400,17 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "fast-046"
     type: vless
-    server: "104.16.0.1"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
+    server: "170.114.46.6"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
     network: ws
     ws-opts:
-      path: "/tyxyws"
+      path: "/"
       headers:
-        Host: "jp3.yohototo.top"
+        Host: "free.nadun.store"
   - name: "fast-047"
     type: vless
-    server: "104.24.31.89"
+    server: "104.16.10.48"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -445,7 +422,7 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "fast-048"
     type: vless
-    server: "104.16.111.195"
+    server: "104.17.50.53"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -456,34 +433,24 @@ proxies:
       headers:
         Host: "jp3.yohototo.top"
   - name: "fast-049"
+    type: trojan
+    server: "lingering-fire-1fe9.vpnetwork3567.workers.dev"
+    port: 443
+    password: "963A4918-A630-29DA-A873-093CDF8AD784"
+    tls: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "fast-050"
     type: vmess
-    server: "104.21.91.53"
-    port: 8443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
-    tls: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "fast-050"
-    type: vless
-    server: "104.19.164.155"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
   - name: "fast-051"
     type: vless
-    server: "104.21.70.228"
+    server: "104.16.10.135"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -495,7 +462,7 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "fast-052"
     type: vless
-    server: "104.16.10.72"
+    server: "104.18.42.98"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -507,7 +474,7 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "fast-053"
     type: vless
-    server: "104.16.10.2"
+    server: "104.16.0.1"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -518,19 +485,245 @@ proxies:
       headers:
         Host: "jp3.yohototo.top"
   - name: "fast-054"
-    type: vmess
-    server: "172.66.0.1"
+    type: vless
+    server: "104.21.70.228"
     port: 443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
-    servername: "vmess.lbw666.dpdns.org"
+    servername: "jp3.yohototo.top"
     network: ws
     ws-opts:
-      path: "/ws"
+      path: "/tyxyws"
       headers:
-        Host: "vmess.lbw666.dpdns.org"
+        Host: "jp3.yohototo.top"
+  - name: "fast-055"
+    type: vless
+    server: "104.16.10.2"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-056"
+    type: vless
+    server: "104.24.0.1"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-057"
+    type: vless
+    server: "104.21.70.21"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-058"
+    type: vless
+    server: "104.21.34.106"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-059"
+    type: vless
+    server: "104.19.164.155"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-060"
+    type: vless
+    server: "104.27.46.35"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-061"
+    type: vless
+    server: "172.67.156.147"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-062"
+    type: vless
+    server: "104.19.33.25"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-063"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-064"
+    type: vless
+    server: "104.19.48.107"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-065"
+    type: vless
+    server: "104.21.6.186"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-066"
+    type: vless
+    server: "104.21.33.59"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-067"
+    type: vless
+    server: "104.17.50.227"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-068"
+    type: vless
+    server: "104.16.10.185"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-069"
+    type: vless
+    server: "162.159.254.3"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-070"
+    type: vless
+    server: "172.67.217.240"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-071"
+    type: vless
+    server: "104.16.111.195"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-072"
+    type: vless
+    server: "141.193.213.21"
+    port: 8443
+    uuid: "4d8d9640-7cc7-4c55-ba54-6ce0d1709541"
+    tls: true
+    servername: "matrix.learnpodedu.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.learnpodedu.com"
+  - name: "fast-073"
+    type: vless
+    server: "104.21.0.87"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
 proxy-groups:
   - name: Auto-Fast
     type: url-test
@@ -589,6 +782,25 @@ proxy-groups:
       - "fast-052"
       - "fast-053"
       - "fast-054"
+      - "fast-055"
+      - "fast-056"
+      - "fast-057"
+      - "fast-058"
+      - "fast-059"
+      - "fast-060"
+      - "fast-061"
+      - "fast-062"
+      - "fast-063"
+      - "fast-064"
+      - "fast-065"
+      - "fast-066"
+      - "fast-067"
+      - "fast-068"
+      - "fast-069"
+      - "fast-070"
+      - "fast-071"
+      - "fast-072"
+      - "fast-073"
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: PROXY
