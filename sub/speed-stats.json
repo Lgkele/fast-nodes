@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T08:46:09Z",
-  "total_nodes": 105,
+  "updated_at": "2026-12-26T08:24:11Z",
+  "total_nodes": 112,
   "protocols": {
-    "ss": 52,
-    "vless": 17,
-    "vmess": 36
+    "ss": 29,
+    "vless": 22,
+    "vmess": 61
   },
   "test_method": "sing-box real HTTP proxy test (request to https://www.gstatic.com/generate_204 through the node, 8s timeout) after TCP latency probe; sorted by measured HTTP latency through the proxy",
   "sources": [
@@ -16,7 +16,7 @@
     "https://raw.githubusercontent.com/Lgkele/node-sub-zixf/main/sub/base64.txt",
     "https://raw.githubusercontent.com/Lgkele/node-sub-zixf/main/sub/v2cross-base64.txt"
   ],
-  "tcp_reachable": 1716,
-  "sing_box_passed": 105,
-  "latency_ms_top": 46.9
+  "tcp_reachable": 1653,
+  "sing_box_passed": 112,
+  "latency_ms_top": 36.2
 }

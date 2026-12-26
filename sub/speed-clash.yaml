@@ -7,142 +7,182 @@ external-controller: 127.0.0.1:9090
 proxies:
   - name: "fast-001"
     type: ss
-    server: "162.251.60.67"
+    server: "45.86.50.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-002"
     type: ss
-    server: "216.152.155.89"
+    server: "173.232.201.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-003"
-    type: ss
-    server: "216.152.155.208"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "84.17.41.2"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
   - name: "fast-004"
     type: ss
-    server: "216.106.178.251"
+    server: "173.232.201.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-005"
     type: ss
-    server: "162.251.61.239"
+    server: "45.86.50.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-006"
     type: ss
-    server: "38.64.138.217"
+    server: "15.204.107.31"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-007"
     type: ss
-    server: "67.220.73.147"
+    server: "15.204.106.165"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-008"
-    type: ss
-    server: "216.106.178.230"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-009"
-    type: ss
-    server: "162.251.61.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-010"
-    type: ss
-    server: "216.152.155.199"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-011"
-    type: ss
-    server: "38.64.138.199"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-012"
-    type: ss
-    server: "162.251.61.109"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-013"
-    type: ss
-    server: "167.88.62.69"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-014"
-    type: ss
-    server: "173.232.182.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-015"
-    type: ss
-    server: "167.88.62.39"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-016"
-    type: ss
-    server: "167.88.62.206"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-017"
-    type: ss
-    server: "162.251.60.30"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-018"
-    type: ss
-    server: "38.128.66.119"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-019"
-    type: ss
-    server: "167.88.62.4"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-020"
-    type: ss
-    server: "38.64.138.121"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-021"
-    type: ss
-    server: "38.68.134.232"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-022"
     type: vmess
-    server: "216.152.155.208"
+    server: "173.232.201.62"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
+  - name: "fast-009"
+    type: vmess
+    server: "173.232.201.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-010"
+    type: vmess
+    server: "173.232.201.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-011"
+    type: vmess
+    server: "173.232.201.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-012"
+    type: vmess
+    server: "173.232.201.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-013"
+    type: vmess
+    server: "188.208.51.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-014"
+    type: vmess
+    server: "173.232.201.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-015"
+    type: vmess
+    server: "188.208.51.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-016"
+    type: vmess
+    server: "15.204.106.167"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-017"
+    type: vmess
+    server: "15.204.107.31"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-018"
+    type: vmess
+    server: "45.86.50.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-019"
+    type: vmess
+    server: "188.208.51.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-020"
+    type: vmess
+    server: "45.86.50.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-021"
+    type: vmess
+    server: "15.204.108.116"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-022"
+    type: ss
+    server: "15.204.106.176"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-023"
     type: vmess
-    server: "162.251.61.16"
+    server: "15.204.106.176"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -150,101 +190,111 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-024"
-    type: ss
-    server: "38.68.134.139"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "15.204.106.100"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-025"
     type: ss
-    server: "162.251.60.26"
+    server: "185.122.130.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-026"
     type: ss
-    server: "167.88.62.120"
+    server: "176.116.34.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-027"
-    type: vmess
-    server: "216.152.155.199"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "31.59.70.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-028"
     type: ss
-    server: "38.114.121.171"
+    server: "185.122.130.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-029"
     type: ss
-    server: "38.83.113.51"
+    server: "185.122.130.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-030"
     type: ss
-    server: "216.106.178.79"
+    server: "45.43.206.162"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-031"
     type: ss
-    server: "38.68.135.114"
+    server: "169.150.221.193"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-032"
-    type: ss
-    server: "167.88.62.68"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "185.204.92.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-033"
-    type: ss
-    server: "38.114.121.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "31.59.70.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-034"
-    type: ss
-    server: "38.64.138.228"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "185.122.130.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-035"
     type: vmess
-    server: "173.232.182.17"
-    port: 1270
+    server: "176.116.34.6"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
-    servername: "xmfhlpy.com"
   - name: "fast-036"
     type: vmess
-    server: "173.232.182.143"
+    server: "185.122.130.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "fast-037"
+    type: vmess
+    server: "31.59.70.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "fast-037"
-    type: ss
-    server: "67.220.73.211"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-038"
     type: vmess
-    server: "173.232.182.159"
+    server: "185.122.130.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -253,7 +303,7 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-039"
     type: vmess
-    server: "173.232.182.8"
+    server: "185.204.92.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -262,8 +312,8 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-040"
     type: vmess
-    server: "173.232.182.80"
-    port: 1270
+    server: "185.204.92.6"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -271,8 +321,8 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-041"
     type: vmess
-    server: "173.232.182.44"
-    port: 1270
+    server: "176.116.34.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -280,7 +330,7 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-042"
     type: vmess
-    server: "173.232.182.60"
+    server: "185.122.130.24"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -289,175 +339,141 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-043"
     type: vmess
-    server: "173.232.182.152"
-    port: 1270
+    server: "185.122.130.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
-    servername: "xmfhlpy.com"
   - name: "fast-044"
     type: vmess
-    server: "173.232.182.53"
-    port: 1270
+    server: "45.43.206.132"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-045"
-    type: vmess
-    server: "173.232.182.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "139.64.165.94"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-046"
-    type: vmess
-    server: "162.251.61.162"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-047"
-    type: vmess
-    server: "38.68.134.232"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "139.64.164.118"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-048"
-    type: vmess
-    server: "173.232.182.125"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-049"
-    type: vmess
-    server: "173.232.182.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-050"
-    type: vmess
-    server: "173.232.182.141"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-051"
-    type: vmess
-    server: "173.232.182.150"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-052"
     type: ss
-    server: "142.214.215.218"
+    server: "139.64.164.73"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-053"
-    type: vmess
-    server: "216.106.178.169"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-054"
-    type: vmess
-    server: "162.251.61.218"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-055"
-    type: vmess
-    server: "173.232.182.168"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-056"
-    type: vmess
-    server: "173.232.182.179"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "76.9.109.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-057"
-    type: vmess
-    server: "38.64.138.148"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
+    type: ss
+    server: "139.64.165.6"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "fast-058"
+    type: ss
+    server: "139.64.165.125"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-059"
+    type: ss
+    server: "139.64.164.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "fast-060"
     type: vmess
-    server: "173.232.182.116"
+    server: "76.9.109.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "fast-061"
+    type: vmess
+    server: "76.9.109.71"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "fast-059"
+  - name: "fast-062"
     type: vmess
-    server: "173.232.182.132"
-    port: 11371
+    server: "139.64.165.6"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "fast-060"
-    type: ss
-    server: "199.189.85.67"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-061"
-    type: ss
-    server: "148.72.132.155"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-062"
-    type: ss
-    server: "148.72.132.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    servername: "xmfhlpy.com"
   - name: "fast-063"
     type: vmess
-    server: "173.232.182.177"
-    port: 11371
+    server: "76.9.109.26"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -465,8 +481,8 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-064"
     type: vmess
-    server: "173.232.182.96"
-    port: 11371
+    server: "76.9.109.44"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -474,128 +490,166 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "fast-065"
     type: vmess
-    server: "173.232.182.107"
+    server: "76.9.109.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-066"
+    type: vmess
+    server: "76.9.109.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-067"
+    type: vmess
+    server: "139.64.165.125"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "fast-066"
-    type: ss
-    server: "38.114.121.31"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-067"
-    type: ss
-    server: "148.72.133.96"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    servername: "xmfhlpy.com"
   - name: "fast-068"
-    type: ss
-    server: "38.114.121.5"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "76.9.109.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-069"
-    type: ss
-    server: "140.150.199.42"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "66.163.114.233"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
   - name: "fast-070"
     type: vmess
-    server: "173.232.182.89"
+    server: "139.64.165.116"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-071"
     type: vmess
-    server: "173.232.182.161"
-    port: 1270
+    server: "76.9.109.51"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-072"
-    type: ss
-    server: "148.72.132.152"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-073"
-    type: ss
-    server: "140.150.199.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-074"
-    type: ss
-    server: "192.155.102.31"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-075"
-    type: ss
-    server: "162.211.120.107"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-076"
-    type: ss
-    server: "38.128.66.185"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-077"
     type: vmess
-    server: "173.232.182.123"
+    server: "76.9.109.24"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
+  - name: "fast-073"
+    type: vmess
+    server: "139.64.164.3"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-074"
+    type: vmess
+    server: "139.64.165.146"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-075"
+    type: vmess
+    server: "76.9.109.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-076"
+    type: vmess
+    server: "76.9.109.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "fast-077"
+    type: vmess
+    server: "76.9.109.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
   - name: "fast-078"
-    type: ss
-    server: "162.251.60.56"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "76.9.109.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-079"
     type: vmess
-    server: "173.232.182.24"
-    port: 11371
+    server: "139.64.164.118"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-080"
-    type: ss
-    server: "109.104.152.123"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "185.215.133.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-081"
-    type: ss
-    server: "109.104.152.98"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "185.215.133.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-082"
-    type: ss
-    server: "38.114.121.35"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "76.9.109.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
   - name: "fast-083"
     type: vmess
-    server: "173.208.207.210"
+    server: "76.9.109.53"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -603,14 +657,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-084"
-    type: ss
-    server: "162.211.121.68"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "66.163.114.246"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "fast-085"
     type: vmess
-    server: "67.220.73.211"
+    server: "139.64.165.128"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -618,23 +675,29 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
   - name: "fast-086"
-    type: ss
-    server: "208.110.71.35"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-087"
     type: vmess
-    server: "140.150.199.50"
+    server: "76.9.109.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
+  - name: "fast-087"
+    type: vless
+    server: "172.64.145.110"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    tls: true
+    servername: "xx.jimobenpao.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xx.jimobenpao.com"
   - name: "fast-088"
     type: vless
-    server: "172.64.145.58"
+    server: "104.25.245.106"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -646,19 +709,19 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-089"
     type: vless
-    server: "188.114.99.137"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    server: "188.114.99.0"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
-    servername: "site.check-looks.space"
+    servername: "xx.jimobenpao.com"
     network: ws
     ws-opts:
       path: "/"
       headers:
-        Host: "site.check-looks.space"
+        Host: "xx.jimobenpao.com"
   - name: "fast-090"
     type: vless
-    server: "104.19.149.171"
+    server: "104.19.34.37"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -670,7 +733,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-091"
     type: vless
-    server: "104.18.47.36"
+    server: "188.114.98.0"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -682,7 +745,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-092"
     type: vless
-    server: "188.164.248.18"
+    server: "104.19.149.171"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -694,7 +757,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-093"
     type: vless
-    server: "104.18.94.238"
+    server: "104.17.136.107"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -706,7 +769,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-094"
     type: vless
-    server: "172.64.156.164"
+    server: "104.17.139.125"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -718,7 +781,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-095"
     type: vless
-    server: "104.17.145.43"
+    server: "104.18.93.7"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -730,19 +793,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-096"
     type: vless
-    server: "104.21.34.106"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
-    network: ws
-    ws-opts:
-      path: "tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "fast-097"
-    type: vless
-    server: "104.18.94.107"
+    server: "162.159.153.209"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -752,9 +803,19 @@ proxies:
       path: "/"
       headers:
         Host: "xx.jimobenpao.com"
+  - name: "fast-097"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
+    network: ws
+    ws-opts:
+      path: "/put"
+      headers:
+        Host: "ds6fb3q8fg3nh.cloudfront.net"
   - name: "fast-098"
     type: vless
-    server: "172.67.74.177"
+    server: "104.21.83.94"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -766,7 +827,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-099"
     type: vless
-    server: "104.21.89.251"
+    server: "172.67.161.104"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
@@ -778,45 +839,41 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "fast-100"
     type: vless
-    server: "188.114.99.0"
+    server: "104.18.99.69"
     port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
-    servername: "jp3.yohototo.top"
+    servername: "xx.jimobenpao.com"
     network: ws
     ws-opts:
-      path: "tyxyws"
+      path: "/"
       headers:
-        Host: "jp3.yohototo.top"
+        Host: "xx.jimobenpao.com"
   - name: "fast-101"
     type: vless
-    server: "aisplay.ais.co.th"
-    port: 80
-    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
+    server: "xx.jimobenpao.com"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    tls: true
+    servername: "xx.jimobenpao.com"
     network: ws
     ws-opts:
-      path: "/put"
+      path: "/"
       headers:
-        Host: "ds6fb3q8fg3nh.cloudfront.net"
+        Host: "xx.jimobenpao.com"
   - name: "fast-102"
     type: vless
-    server: "104.21.33.59"
+    server: "104.17.205.68"
     port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
-    servername: "jp3.yohototo.top"
+    servername: "xx.jimobenpao.com"
     network: ws
     ws-opts:
-      path: "/tyxyws"
+      path: "/"
       headers:
-        Host: "jp3.yohototo.top"
+        Host: "xx.jimobenpao.com"
   - name: "fast-103"
-    type: ss
-    server: "38.18.231.123"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "fast-104"
     type: vless
     server: "104.21.0.1"
     port: 443
@@ -828,9 +885,9 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "fast-105"
+  - name: "fast-104"
     type: vless
-    server: "188.114.98.0"
+    server: "104.21.34.106"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     tls: true
@@ -840,6 +897,110 @@ proxies:
       path: "tyxyws"
       headers:
         Host: "jp3.yohototo.top"
+  - name: "fast-105"
+    type: vless
+    server: "188.114.99.137"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-106"
+    type: vless
+    server: "104.17.70.206"
+    port: 8443
+    uuid: "bb92a111-892e-48a9-ab64-18e263edd643"
+    tls: true
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freenettunneling.sahanwickraramasinghe.tech"
+  - name: "fast-107"
+    type: vmess
+    server: "104.27.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "fast-108"
+    type: vmess
+    server: "172.66.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "fast-109"
+    type: vless
+    server: "172.67.74.177"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    tls: true
+    servername: "xx.jimobenpao.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xx.jimobenpao.com"
+  - name: "fast-110"
+    type: vmess
+    server: "188.114.96.3"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "fast-111"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "fast-112"
+    type: vmess
+    server: "104.17.77.77"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
 proxy-groups:
   - name: Auto-Fast
     type: url-test
@@ -949,6 +1110,13 @@ proxy-groups:
       - "fast-103"
       - "fast-104"
       - "fast-105"
+      - "fast-106"
+      - "fast-107"
+      - "fast-108"
+      - "fast-109"
+      - "fast-110"
+      - "fast-111"
+      - "fast-112"
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: PROXY
