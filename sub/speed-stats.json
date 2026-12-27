@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-26T08:24:11Z",
-  "total_nodes": 112,
+  "updated_at": "2026-12-27T08:29:05Z",
+  "total_nodes": 150,
   "protocols": {
-    "ss": 29,
-    "vless": 22,
-    "vmess": 61
+    "ss": 15,
+    "trojan": 20,
+    "vless": 64,
+    "vmess": 51
   },
-  "test_method": "sing-box real HTTP proxy test (request to https://www.gstatic.com/generate_204 through the node, 8s timeout) after TCP latency probe; sorted by measured HTTP latency through the proxy",
+  "test_method": "TCP connect latency sorting only (fallback: sing-box binary not available); TCP probe 3s timeout",
   "sources": [
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt",
@@ -16,7 +17,7 @@
     "https://raw.githubusercontent.com/Lgkele/node-sub-zixf/main/sub/base64.txt",
     "https://raw.githubusercontent.com/Lgkele/node-sub-zixf/main/sub/v2cross-base64.txt"
   ],
-  "tcp_reachable": 1653,
-  "sing_box_passed": 112,
-  "latency_ms_top": 36.2
+  "tcp_reachable": 1772,
+  "sing_box_passed": 0,
+  "latency_ms_top": 1.1
 }
